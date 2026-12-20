@@ -126,3 +126,5 @@ pnpm run check:dsh-install
 ## License and acknowledgements
 
 Copyright 2026 Frank Song for Codex Connect modifications and additional work. This project contains software derived from [Yan-Zero/dsh-codex](https://github.com/Yan-Zero/dsh-codex); Copyright 2026 Yan-Zero is retained for upstream material. Both are distributed under Apache-2.0; see [NOTICE](NOTICE).
+
+Original contributions by dat-lequoc in this fork are licensed under [MITNC-1.0](LICENSE-MITNC).

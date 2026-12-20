@@ -72,6 +72,7 @@
     "./package.json": "./package.json"
   },
   "files": [
+    "LICENSE-MITNC",
     "lib",
     "compatibility.json",
     "cordis.patch.yml",
@@ -85,7 +86,7 @@
   "dependencies": {
     "undici": "^8.10.0"
   },
-  "license": "Apache-2.0",
+  "license": "SEE LICENSE IN LICENSE-MITNC",
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"

@@ -126,3 +126,5 @@ pnpm run check:dsh-install
 ## 许可证与致谢
 
 Codex Connect 的修改与新增工作 Copyright 2026 Frank Song。本项目包含派生自 [Yan-Zero/dsh-codex](https://github.com/Yan-Zero/dsh-codex) 的软件；上游内容继续保留 Copyright 2026 Yan-Zero。两部分均按 Apache-2.0 发布，详情见 [NOTICE](../NOTICE)。
+
+dat-lequoc 在此分支中的原创贡献采用 [MITNC-1.0](../LICENSE-MITNC) 许可。
